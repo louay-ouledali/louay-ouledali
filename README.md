@@ -22,7 +22,7 @@ class MohamedLouay:
     def __init__(self):
         self.name = "Mohamed Louay Ouled Ali"
         self.location = "Tunisia 🇹🇳"
-        self.education = "Eng. Degree — Computer Systems Engineering @ ISTIC"
+        self.education = "Bachelor. Degree — Computer Systems Engineering @ ISTIC"
         self.status = "🎓 Engineering Graduate (2026)"
         
     def current_focus(self):
