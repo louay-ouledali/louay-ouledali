@@ -48,13 +48,13 @@ class LouayOuledAli:
 
 | Project | What it does | Built with | See it |
 |:--------|:-------------|:-----------|:-------|
-| 🛡️ **[AuditForge](https://github.com/louay-ouledali/Audit_Forge)** | Checks how systems are really configured against security benchmarks (CIS, NIST, ISO), then turns the findings into a report. Built during my internship at EY Tunisia. | Python, FastAPI, React, TypeScript, PostgreSQL, Docker | [Presentation](https://louay-ouledali.web.app/projects/auditforge) |
-| 🎤 **[StagePilot](https://github.com/louay-ouledali/stagepilot)** | Offline presentation assistant: a teleprompter that follows your voice and a two-screen cockpit. | TypeScript, React, Electron, Whisper | [Presentation](https://louay-ouledali.web.app/projects/stagepilot) |
-| 🔗 **[Dynamic Database Connector](https://github.com/louay-ouledali/dynamic-db-connector)** | One platform for four database engines, with AI log analysis. Built during my internship at MS Solutions Tunisia. | Spring Boot, Angular, RabbitMQ, Redis, Python, Ollama, Docker | [Presentation](https://louay-ouledali.web.app/projects/dynamic-db-connector) |
-| 🎙️ **[Yapper](https://github.com/louay-ouledali/yapper)** | Offline voice dictation in 15 languages: record, transcribe, then clean up the text with AI on your own machine. | TypeScript, React, Electron, Whisper, WebGPU | [Presentation](https://louay-ouledali.web.app/projects/yapper) |
-| 🌐 **Portfolio** | My website, with an animated presentation of each project above. | React, Firebase | [Website](https://louay-ouledali.web.app) |
-| 📈 **Data Warehouse for Log Analytics** | Star schema and ETL pipelines for logs, with Power BI dashboards. | SQL, DAX, Power BI, ETL | |
-| ⚡ **N8n Automation Workflows** | Keeps a database and APIs in sync, with automatic data cleaning. | N8n, REST APIs | |
+| <picture><source media="(prefers-color-scheme: light)" srcset="assets/auditforge-light.svg"><img src="assets/auditforge-dark.svg" height="44" alt="AuditForge logo"></picture><br>**[AuditForge](https://github.com/louay-ouledali/Audit_Forge)** | Checks how systems are really configured against security benchmarks (CIS, NIST, ISO), then turns the findings into a report. Built during my internship at EY Tunisia. | Python, FastAPI, React, TypeScript, PostgreSQL, Docker | [Presentation](https://louay-ouledali.web.app/projects/auditforge) |
+| <img src="assets/stagepilot.png" height="44" alt="StagePilot logo"><br>**[StagePilot](https://github.com/louay-ouledali/stagepilot)** | Offline presentation assistant: a teleprompter that follows your voice and a two-screen cockpit. | TypeScript, React, Electron, Whisper | [Presentation](https://louay-ouledali.web.app/projects/stagepilot) |
+| <img src="assets/ddc.svg" height="44" alt="Dynamic Database Connector logo"><br>**[Dynamic Database Connector](https://github.com/louay-ouledali/dynamic-db-connector)** | One platform for four database engines, with AI log analysis. Built during my internship at MS Solutions Tunisia. | Spring Boot, Angular, RabbitMQ, Redis, Python, Ollama, Docker | [Presentation](https://louay-ouledali.web.app/projects/dynamic-db-connector) |
+| <img src="assets/yapper.png" height="44" alt="Yapper logo"><br>**[Yapper](https://github.com/louay-ouledali/yapper)** | Offline voice dictation in 15 languages: record, transcribe, then clean up the text with AI on your own machine. | TypeScript, React, Electron, Whisper, WebGPU | [Presentation](https://louay-ouledali.web.app/projects/yapper) |
+| <picture><source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.svg"><img src="assets/portfolio-dark.svg" height="44" alt="Portfolio logo"></picture><br>**Portfolio** | My website, with an animated presentation of each project above. | React, Firebase | [Website](https://louay-ouledali.web.app) |
+| **Data Warehouse for Log Analytics** | Star schema and ETL pipelines for logs, with Power BI dashboards. | SQL, DAX, Power BI, ETL | |
+| **N8n Automation Workflows** | Keeps a database and APIs in sync, with automatic data cleaning. | N8n, REST APIs | |
 
 ---
 
@@ -131,7 +131,7 @@ class LouayOuledAli:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=louay-ouledali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=louay-ouledali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="GitHub Stats" height="170"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=louay-ouledali&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=louay-ouledali&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="700"/>
